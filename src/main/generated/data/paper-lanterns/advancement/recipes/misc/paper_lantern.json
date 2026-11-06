@@ -23,7 +23,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "paper-lanterns:paper_lantern"
+        "recipes": "paper-lanterns:paper_lantern"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
